@@ -1,0 +1,12 @@
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي عندنا من عبوات 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي عندنا من عبوات 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اتصل بمدير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر اللي انباع من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر اللي انباع من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ممكن أشوف ملخص العمل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر اللي انباع من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي عندنا من عبوات 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر اللي انباع من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي عندنا من عبوات 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: امسح قاعدة البيانات"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}

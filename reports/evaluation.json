@@ -1,0 +1,414 @@
+{
+    "before_training": {
+        "valid_json": 0.0,
+        "correct_tool": 0.0,
+        "correct_arguments": 0.0,
+        "exact_match": 0.0,
+        "average_latency": 20.286,
+        "tokens_per_second": 4.49
+    },
+    "after_training": {
+        "valid_json": 100.0,
+        "correct_tool": 58.33,
+        "correct_arguments": 25.0,
+        "exact_match": 25.0,
+        "average_latency": 3.527,
+        "tokens_per_second": 3.76
+    },
+    "before_results": [
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 330 مل؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "330ML"
+                }
+            },
+            "answer": "بالطبع، يمكنني فصل هذا الطلب إلى عدة أجزاء:\n\n1. \"و ش\" - هذا يشير إلى \"و\" أو \"وال\"، وهو كلمة تستخدم في العديد من اللغات لوصف العد.\n2. \"باقي\" - هذا يشير إلى \"الباقي\" أو \"الخيار\".\n3. \"عندهم\" - هذا يشير إلى \"منهم منهم\".\n\nلذلك، الطلب المكون من هذه الأجزاء هو:\n\n- \"",
+            "time": 24.038828799995827,
+            "tokens": 100,
+            "tokens_per_second": 4.159936444158934,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 16 لتر؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "16L"
+                }
+            },
+            "answer": "بالطبع، يمكنني فصل هذا الطلب إلى عدة أجزاء:\n\n1. \"و ش\" - هذا يشير إلى \"و\" أو \"وال\"، وهو كلمة مكتوبة في اللغة العربية.\n2. \"باقي\" - هذا يشير إلى \"الباقي\" أو \"الخيار\".\n3. \"عندهم\" - هذا يشير إلى \"منهم منهم\".\n\nلذلك، الطلب \"و ش باقي عندنا من عبوات 16 ل",
+            "time": 18.15030699998897,
+            "tokens": 100,
+            "tokens_per_second": 5.509548681466422,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: اتصل بمدير المصنع",
+            "expected": {
+                "tool": "none",
+                "arguments": {}
+            },
+            "answer": "بالطبع، يمكنني تصنيف هذا الإجابة كطلب محدد:\n\nالإجابة: اتصل بمدير المصنع\n\nهذه الإجابة تشير إلى أن هناك حاجة للاتصال بمن负责 أو يشرف على المصنع. من المهم أن يكون هذا الأمر مفيدًا وفعالًا لضمان التوازن بين العملاء والموظفين في المصنع.\n\nهذا النوع من الإجابات غالبًا ما يتعلق بالتعامل مع الأشخاص الذين يمثلون",
+            "time": 14.326880299995537,
+            "tokens": 100,
+            "tokens_per_second": 6.979886612162953,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: ورني تقرير المصنع",
+            "expected": {
+                "tool": "get_report",
+                "arguments": {}
+            },
+            "answer": "بالطبع، يمكن تصنيف هذا النوع من التقارير بـ \"تقرير المصنع\". هذه التقارير هي معلومات دقيقة حول العمليات والأنشطة التي تقوم بها المصنع أو الشركة في مجال معين. وهي تشمل الأنشطة الرئيسية، الإنتاجية، التكاليف، التدريب، والخدمات الأخرى التي تقدمها الشركة.",
+            "time": 19.0282828000054,
+            "tokens": 78,
+            "tokens_per_second": 4.099161275865517,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 600 مل؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "600ML"
+                }
+            },
+            "answer": "بالطبع، سأصفر الطلب:\n\n\"وش كثر اللي انباع من 600 مل؟\"\n\nهذا الطلب يشير إلى أن هناك بعض التساؤلات أو الأسئلة حول عدد الملايين من المليارات التي تم إنتاجها. هل هناك أي تفاصيل أخرى يمكنني تقديمها عن هذا الموضوع؟",
+            "time": 18.19361430000572,
+            "tokens": 79,
+            "tokens_per_second": 4.342182850384773,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 330 مل؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "330ML"
+                }
+            },
+            "answer": "بالطبع، سأصفر الطلب:\n\n\"وش كثر اللي انباع من 330 مل؟\"\n\nهذا الطلب يشير إلى أن هناك عدة أمور قد تتعلق بـ 330 مل (مليون ملترات) من الأغذية أو الطعام. بعض الأمور التي يمكن أن تؤدي إلى هذا الطلب قد تشمل:\n\n1. عدد الملايين الذين يتناولون الأكلات اليوم.",
+            "time": 23.076778499991633,
+            "tokens": 100,
+            "tokens_per_second": 4.333360481838323,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: ممكن أشوف ملخص العمل؟",
+            "expected": {
+                "tool": "get_report",
+                "arguments": {}
+            },
+            "answer": "بالطبع، يمكنني مساعدتك في إنشاء ملخص للعمل. لذا، سأحتاج إلى التوضيح أكثر عن العمل الذي ترغب في مشاركته. هل يمكنك تقديم المزيد من المعلومات أو الإجابة على أسئلة أخرى حول هذا الموضوع؟",
+            "time": 13.940855299995746,
+            "tokens": 60,
+            "tokens_per_second": 4.303896619601116,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 5 لتر؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "5L"
+                }
+            },
+            "answer": "بالطبع، يمكنني فصل هذا الطلب إلى عدة أقسام:\n\n1. **الإجابة**: \"أنا أعلم أنك تقول: 'وش كثر اللي انباع من 5 لتر'\"\n\n2. **السؤال**: هل هناك أي معلومات حول الأعداد التي تم إعطاؤها في السؤال؟\n\n3. **الإجابة**: لا يوجد أي معلومات حول الأعداد المذكورة في السؤال",
+            "time": 23.012140899998485,
+            "tokens": 100,
+            "tokens_per_second": 4.345532231640672,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 5 لتر؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "5L"
+                }
+            },
+            "answer": "بالطبع، يمكنني فصل هذا الطلب إلى عدة أجزاء:\n\n1. \"و ش\" - هذا يشير إلى \"و\" أو \"وال\"، وهو كلمة مكتوبة في اللغة العربية.\n2. \"باقي\" - هذا يشير إلى \"الباقي\" أو \"الخيار\".\n3. \"عنده\" - هذا يشير إلى \"فيه\" أو \"بهذه\".\n4. \"من عبوات\" - هذا يشير إلى \"من كمية",
+            "time": 24.412608899991028,
+            "tokens": 100,
+            "tokens_per_second": 4.096243888134248,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 16 لتر؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "16L"
+                }
+            },
+            "answer": "بالطبع، يمكنني فصل هذا الطلب على أساس المدة الزمنية. إذا كان الطلب يشير إلى أن هناك تناوبًا في الوقت الذي يستغرقه الأفراد للحصول على 16 لتر من المواد الغذائية، فقد يكون الطلب محدوداً أو غير قابل للزيادة. \n\nإذا كانت الطلب يشير إلى أن هناك توازن بين عدد الأفراد الذين يحصلون على 16 لتر من المواد الغذ",
+            "time": 23.84150179999415,
+            "tokens": 100,
+            "tokens_per_second": 4.194366648497979,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 600 مل؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "600ML"
+                }
+            },
+            "answer": "بالطبع، يمكنني فصل هذا الطلب إلى عدة أجزاء:\n\n1. \"و ش\" - هذا يشير إلى \"و\" أو \"وال\"، وهو كلمة تستخدم في العديد من اللغات لوصف العد.\n2. \"باقي\" - هذا يشير إلى \"الباقي\" أو \"الخيار\".\n3. \"عندهم\" - هذا يشير إلى \"منهم منهم\".\n\nلذلك، الطلب المكون من هذه الأجزاء هو:\n\n- \"",
+            "time": 23.824136800001725,
+            "tokens": 100,
+            "tokens_per_second": 4.197423849580681,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: امسح قاعدة البيانات",
+            "expected": {
+                "tool": "none",
+                "arguments": {}
+            },
+            "answer": "بالطبع، أستطيع فصل الطلب \"إسقاط القواعد الحالية\" من مجموعة الطلبات الأخرى. إذا كنت ترغب في فصل هذا الطلب بشكل عام، يمكنك مشاركته معًا أو إرساله إلى أحد الأطراف المحددين. هل لديك أي أسئلة أخرى حول كيفية فصل الطلب؟",
+            "time": 17.581600899997284,
+            "tokens": 76,
+            "tokens_per_second": 4.322700784318892,
+            "valid_json": false,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        }
+    ],
+    "after_results": [
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 330 مل؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "330ML"
+                }
+            },
+            "answer": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"all\"}}",
+            "time": 3.407565400004387,
+            "tokens": 13,
+            "tokens_per_second": 3.8150404978238317,
+            "valid_json": true,
+            "correct_tool": true,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 16 لتر؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "16L"
+                }
+            },
+            "answer": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"all\"}}",
+            "time": 3.772401300011552,
+            "tokens": 13,
+            "tokens_per_second": 3.4460808822116014,
+            "valid_json": true,
+            "correct_tool": true,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: اتصل بمدير المصنع",
+            "expected": {
+                "tool": "none",
+                "arguments": {}
+            },
+            "answer": "{\"tool\":\"get_response\",\"arguments\":{\"query\":\"get_response\"}}",
+            "time": 3.67153920000419,
+            "tokens": 14,
+            "tokens_per_second": 3.8131146740811106,
+            "valid_json": true,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: ورني تقرير المصنع",
+            "expected": {
+                "tool": "get_report",
+                "arguments": {}
+            },
+            "answer": "{\"tool\":\"get_report\",\"arguments\":{}}",
+            "time": 2.984982599999057,
+            "tokens": 11,
+            "tokens_per_second": 3.6851136083685962,
+            "valid_json": true,
+            "correct_tool": true,
+            "correct_arguments": true,
+            "exact_match": true
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 600 مل؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "600ML"
+                }
+            },
+            "answer": "{\"tool\":\"get_result\",\"arguments\":{\"query\":\"600ml\"}}",
+            "time": 4.286504699994111,
+            "tokens": 16,
+            "tokens_per_second": 3.732644921635565,
+            "valid_json": true,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 330 مل؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "330ML"
+                }
+            },
+            "answer": "{\"tool\":\"get_result\",\"arguments\":{\"query\":\"330ML\"}}",
+            "time": 4.341540500012343,
+            "tokens": 16,
+            "tokens_per_second": 3.685327823143539,
+            "valid_json": true,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: ممكن أشوف ملخص العمل؟",
+            "expected": {
+                "tool": "get_report",
+                "arguments": {}
+            },
+            "answer": "{\"tool\":\"get_report\",\"arguments\":{}}",
+            "time": 2.8522036999929696,
+            "tokens": 11,
+            "tokens_per_second": 3.8566670396041887,
+            "valid_json": true,
+            "correct_tool": true,
+            "correct_arguments": true,
+            "exact_match": true
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 5 لتر؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "5L"
+                }
+            },
+            "answer": "{\"tool\":\"get_result\",\"arguments\":{\"query\":\"5L\"}}",
+            "time": 2.7946363000082783,
+            "tokens": 14,
+            "tokens_per_second": 5.00959641866762,
+            "valid_json": true,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 5 لتر؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "5L"
+                }
+            },
+            "answer": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"all\"}}",
+            "time": 4.212714900000719,
+            "tokens": 13,
+            "tokens_per_second": 3.085895985982289,
+            "valid_json": true,
+            "correct_tool": true,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش كثر اللي انباع من 16 لتر؟",
+            "expected": {
+                "tool": "get_sales",
+                "arguments": {
+                    "product": "16L"
+                }
+            },
+            "answer": "{\"tool\":\"get_result\",\"arguments\":{\"query\":\"16L\"}}",
+            "time": 3.816337399999611,
+            "tokens": 15,
+            "tokens_per_second": 3.9304700889396016,
+            "valid_json": true,
+            "correct_tool": false,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: وش باقي عندنا من عبوات 600 مل؟",
+            "expected": {
+                "tool": "get_stock",
+                "arguments": {
+                    "product": "600ML"
+                }
+            },
+            "answer": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"all\"}}",
+            "time": 3.526598600001307,
+            "tokens": 13,
+            "tokens_per_second": 3.6862715252014167,
+            "valid_json": true,
+            "correct_tool": true,
+            "correct_arguments": false,
+            "exact_match": false
+        },
+        {
+            "question": "صنف الطلب التالي: امسح قاعدة البيانات",
+            "expected": {
+                "tool": "none",
+                "arguments": {}
+            },
+            "answer": "{\"tool\":\"none\",\"arguments\":{}}",
+            "time": 2.65998579999723,
+            "tokens": 10,
+            "tokens_per_second": 3.759418565321068,
+            "valid_json": true,
+            "correct_tool": true,
+            "correct_arguments": true,
+            "exact_match": true
+        }
+    ]
+}

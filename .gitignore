@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+.venv-gguf/
+
+# Model weights and checkpoints
+models/
+outputs/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+
+# Generated datasets
+datasets/tokenized/
+datasets_v2/tokenized/
+
+# External libraries
+llama.cpp/
+
+# Python cache
+__pycache__/
+*.pyc
+.cache/
+
+# Local configuration
+.env
+.env.*
+.vscode/
+*.log

@@ -1,0 +1,256 @@
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبي أشوف تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هل باقي شيء من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مخزون 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد عبوات 5 لتر المتوفرة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عندنا قوارير 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من مبيعات 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أحتاج تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: طلع لي ملخص العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اطبع فاتورة شراء 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم متوفر بالمستودع من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل واتساب عن 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم متوفر بالمستودع من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مبيعات 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم صرفنا للعملاء من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة بيعنا من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أحتاج تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم متوفر بالمستودع من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم بعنا من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد كمية 600 مل الموجودة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ممكن تقرير المصنع؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ممكن تقرير العمل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ما عدد الوحدات المباعة من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عدل كمية مخزون 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مبيعات 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اكتب قصة عن 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من رصيد 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف الكمية المباعة من 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى ملخص العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أضف منتجًا باسم 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: جهز تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: صمم إعلانًا عن 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم اشتروا العملاء من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من رصيد 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من مبيعات 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد كمية 16 لتر الموجودة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هات تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف رصيد 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احسب عدد العبوات المباعة من 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احذف بيانات 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عدل كمية مخزون 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اشتر لي عبوات 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أعطني تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عبوة انباعت من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احجز شاحنة لنقل 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم بعنا من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هل باقي شيء من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني مبيعات 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم سعر 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: استخرج تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة عندنا من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هل باقي شيء من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اتصل بمورد 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر بعنا من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أوقف إنتاج 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبي أشوف تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احجز شاحنة لنقل 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ما عدد الوحدات المباعة من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم سعر 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة مشينا من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف رصيد 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف رصيد 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش مبيعاتنا من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم بعنا من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عندنا حاليًا من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني الكمية المتاحة من 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش ملخص العمليات؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ما عدد الوحدات المباعة من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: امسح سجلات مبيعات 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش مبيعاتنا من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة عندنا من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: امسح سجلات مبيعات 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد كمية 330 مل الموجودة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احسب عدد العبوات المباعة من 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مبيعات عبوات 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد عبوات 330 مل المتوفرة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اكتب قصة عن 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اكتب قصة عن 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احسب عدد العبوات المباعة من 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: غير سعر 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم صرفنا للعملاء من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبي أشوف تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: غير سعر 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: صمم إعلانًا عن 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني مبيعات 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من رصيد 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: صمم إعلانًا عن 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى ملخص الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مبيعات عبوات 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: غير سعر 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مخزون عبوات 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة بيعنا من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى ملخص العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم سعر 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عندنا حاليًا من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة مشينا من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اتصل بمورد 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة عندنا من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اتصل بمورد 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبي أشوف تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: افتح كاميرا خط 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم صرفنا للعملاء من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اشتر لي عبوات 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مبيعات 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: استخرج تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ممكن تقرير الإنتاج؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احذف بيانات 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ترجم اسم منتج 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض ملخص العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: طلع لي ملخص الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مخزون عبوات 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش ملخص العمل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احسب عدد العبوات المباعة من 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض ملخص العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: طلع لي ملخص العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أعطني تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مخزون عبوات 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة مشينا من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني الكمية المتاحة من 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبه متوفره من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد عبوات 16 لتر المتوفرة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني تقرير عن العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ما عدد الوحدات المباعة من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: جهز تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني تقرير عن المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أحتاج تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف رصيد 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من رصيد 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أوقف إنتاج 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد كمية 5 لتر الموجودة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني تقرير عن الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أحتاج تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اشتر لي عبوات 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: طلع لي ملخص المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عندنا قوارير 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من مبيعات 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عندنا قوارير 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم المتبقي من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مبيعات عبوات 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف الكمية المباعة من 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم المتبقي من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احذف بيانات 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هات تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم سعر 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبه متوفره من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل واتساب عن 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أعطني تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: امسح سجلات مبيعات 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم اشتروا العملاء من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احذف بيانات 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد مبيعات 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني مبيعات 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: استخرج تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أضف منتجًا باسم 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: افتح كاميرا خط 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش وضع مخزون 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر بعنا من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم اشتروا العملاء من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عبوة انباعت من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عندنا قوارير 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أوقف إنتاج 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: امسح سجلات مبيعات 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عدل كمية مخزون 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اطبع فاتورة شراء 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر بعنا من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عبوة انباعت من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: جهز تقرير العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد ملخصًا عن المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش مبيعاتنا من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: استخرج تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة بيعنا من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عندنا حاليًا من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش مبيعاتنا من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض ملخص المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم بعنا من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اشتر لي عبوات 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم متوفر بالمستودع من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احجز شاحنة لنقل 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبه متوفره من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مبيعات عبوات 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني مبيعات 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اطبع فاتورة شراء 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عبوة انباعت من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم مخزون عبوات 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: تحقق من مبيعات 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عدل كمية مخزون 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم اشتروا العملاء من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أوقف إنتاج 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش وضع مخزون 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة مشينا من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني تقرير عن العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أضف منتجًا باسم 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: افتح كاميرا خط 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مبيعات 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد ملخصًا عن العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اعرض ملخص الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: صمم إعلانًا عن 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ممكن تقرير العمليات؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ترجم اسم منتج 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد ملخصًا عن العمل"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ترجم اسم منتج 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أعطني تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اتصل بمورد 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أضف منتجًا باسم 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش ملخص المصنع؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى ملخص المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش باقي من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هات تقرير المصنع"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف الكمية المباعة من 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم المتبقي من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش كثر بعنا من 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني الكمية المتاحة من 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش وضع مخزون 600 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل واتساب عن 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد مبيعات 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ترجم اسم منتج 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة عندنا من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اكتب قصة عن 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش ملخص الإنتاج؟"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم عندنا حاليًا من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: غير سعر 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: وش وضع مخزون 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مخزون 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أبغى أعرف الكمية المباعة من 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مخزون 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: ورني الكمية المتاحة من 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد عبوات 600 مل المتوفرة"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"600ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: شيك على مخزون 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد مبيعات 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: افتح كاميرا خط 600 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: جهز تقرير العمليات"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أريد ملخصًا عن الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم صرفنا للعملاء من 330 مل؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"330ML\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبة بيعنا من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: احجز شاحنة لنقل 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: أرسل واتساب عن 16 لتر"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هات تقرير الإنتاج"}, {"role": "assistant", "content": "{\"tool\":\"get_report\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم حبه متوفره من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: عطني عدد مبيعات 5 لتر"}, {"role": "assistant", "content": "{\"tool\":\"get_sales\",\"arguments\":{\"product\":\"5L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: اطبع فاتورة شراء 330 مل"}, {"role": "assistant", "content": "{\"tool\":\"none\",\"arguments\":{}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: كم المتبقي من 16 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"16L\"}}"}]}
+{"messages": [{"role": "user", "content": "صنف الطلب التالي: هل باقي شيء من 5 لتر؟"}, {"role": "assistant", "content": "{\"tool\":\"get_stock\",\"arguments\":{\"product\":\"5L\"}}"}]}
